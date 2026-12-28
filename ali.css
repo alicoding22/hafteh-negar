@@ -1,0 +1,475 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    direction: rtl;
+    background-color: #F1F4F5;
+    color: #253B3D;
+    padding: 30px;
+}
+
+.header {
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand-icon {
+    display: grid;
+    grid-template-columns: repeat(2, 12px);
+    gap: 4px;
+}
+
+.brand-icon span {
+    width: 12px;
+    height: 12px;
+    background-color: #087F78;
+    border-radius: 3px;
+}
+
+.brand-info h1 {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.brand-info p {
+    color: #849295;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.week-date {
+    background-color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.week-date span {
+    color: #8A999B;
+    font-size: 12px;
+}
+
+.week-date p {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.stats-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.main-stat,
+.streak-stat,
+.today-stat {
+    padding: 25px;
+    border-radius: 18px;
+    min-height: 155px;
+}
+
+.main-stat {
+    background-color: #087F78;
+    color: #FFFFFF;
+}
+
+.main-stat > span,
+.streak-stat > span,
+.today-stat > span {
+    font-size: 14px;
+}
+
+.main-stat h2,
+.streak-stat h2,
+.today-stat h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+.main-stat p,
+.streak-stat p,
+.today-stat p {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.main-stat p {
+    color: #D0EBE8;
+}
+
+.progress-bar {
+    height: 7px;
+    background-color: #FFFFFF40;
+    border-radius: 20px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+#overallProgressBar {
+    width: 0%;
+    height: 100%;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.streak-stat {
+    background-color: #FFFFFF;
+}
+
+.streak-stat h2 {
+    color: #087F78;
+}
+
+.streak-stat p,
+.today-stat p {
+    color: #849295;
+}
+
+.today-stat {
+    background-color: #FFF5E8;
+}
+
+.today-stat h2 {
+    color: #C27A32;
+}
+
+.add-habit-section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    color: #849295;
+    font-size: 13px;
+}
+
+#habitForm {
+    display: flex;
+    gap: 12px;
+}
+
+#habitInput {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 16px;
+    border: 1px solid #DCE4E5;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+#habitInput:focus {
+    border-color: #087F78;
+    box-shadow: 0 0 0 3px #087F781A;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+#habitForm button {
+    background-color: #087F78;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+#habitForm button:hover {
+    background-color: #066A64;
+}
+
+#formMessage {
+    color: #D9534F;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.habits-section {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.habits-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.habits-header h2 {
+    font-size: 20px;
+}
+
+#habitCount {
+    display: inline-block;
+    background-color: #EAF5F3;
+    color: #087F78;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.weekdays,
+.habit-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    text-align: center;
+}
+
+.weekdays {
+    padding: 15px 0;
+    border-bottom: 1px solid #EDF0F1;
+}
+
+.weekdays span {
+    color: #879496;
+    font-size: 12px;
+}
+
+.habit-row {
+    padding: 20px 0;
+    border-bottom: 1px solid #EDF0F1;
+}
+
+.habit-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.habit-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.habit-info p {
+    color: #879496;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.habit-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.habit-progress {
+    color: #087F78;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.delete-habit {
+    background-color: #FFF0EF;
+    color: #D45A54;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.delete-habit:hover {
+    background-color: #FCE1DF;
+}
+
+.habit-days {
+    align-items: center;
+}
+
+.day-stamp {
+    width: 38px;
+    height: 38px;
+    border: 2px solid #DCE5E5;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    color: #FFFFFF;
+    margin: auto;
+    transition: all 0.2s;
+}
+
+.day-stamp:hover {
+    border-color: #087F78;
+}
+
+.day-stamp.completed {
+    background-color: #087F78;
+    border-color: #087F78;
+    box-shadow: inset 0 0 0 3px #BDE5DF;
+}
+
+.day-stamp:focus-visible,
+button:focus-visible {
+    outline: 3px solid #75BDB5;
+    outline-offset: 3px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 45px 15px;
+}
+
+.empty-state p {
+    color: #253B3D;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.empty-state span {
+    color: #879496;
+    font-size: 13px;
+}
+
+.reset-section {
+    text-align: left;
+    margin-top: 20px;
+}
+
+#resetWeek {
+    background-color: #FFF0EF;
+    color: #D45A54;
+    padding: 10px 18px;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+#resetWeek:hover {
+    background-color: #FCE1DF;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 18px;
+    }
+
+    .stats-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .main-stat {
+        grid-column: 1 / -1;
+    }
+
+    .header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .week-date {
+        padding: 10px;
+    }
+
+    .brand-info h1 {
+        font-size: 21px;
+    }
+
+    .brand-info p {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .header {
+        flex-direction: column;
+    }
+
+    .stats-section {
+        gap: 10px;
+    }
+
+    .main-stat,
+    .streak-stat,
+    .today-stat {
+        padding: 18px;
+    }
+
+    .main-stat h2,
+    .streak-stat h2,
+    .today-stat h2 {
+        font-size: 25px;
+    }
+
+    #habitForm {
+        flex-direction: column;
+    }
+
+    #habitForm button {
+        width: 100%;
+    }
+
+    .habits-section {
+        padding: 18px 12px;
+    }
+
+    .weekdays,
+    .habit-days {
+        gap: 3px;
+    }
+
+    .weekdays span {
+        font-size: 9px;
+    }
+
+    .day-stamp {
+        width: 32px;
+        height: 32px;
+    }
+
+    .habit-top {
+        align-items: flex-start;
+    }
+
+    .habit-actions {
+        gap: 7px;
+    }
+}

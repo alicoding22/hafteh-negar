@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هفته‌نگار | پیگیری عادت‌های هفتگی</title>
+    <link rel="stylesheet" href="ali.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="brand-info">
+                <h1>هفته‌نگار</h1>
+                <p>هر روز یک قدم به هدف‌هایت نزدیک‌تر شو</p>
+            </div>
+        </div>
+
+        <div class="week-date">
+            <span>برنامه هفتگی</span>
+            <p id="weekRange">هفته جاری</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="stats-section">
+
+            <div class="main-stat">
+                <span>پیشرفت کلی هفته</span>
+                <h2 id="overallProgress">۰٪</h2>
+                <p id="overallDetails">۰ از ۰ روز انجام شده</p>
+
+                <div class="progress-bar">
+                    <div id="overallProgressBar"></div>
+                </div>
+            </div>
+
+            <div class="streak-stat">
+                <span>بهترین استمرار</span>
+                <h2 id="bestStreak">۰ روز</h2>
+                <p>بیشترین روزهای متوالی</p>
+            </div>
+
+            <div class="today-stat">
+                <span>انجام امروز</span>
+                <h2 id="todayCount">۰ عادت</h2>
+                <p>عادت‌های انجام‌شده امروز</p>
+            </div>
+
+        </section>
+
+        <section class="add-habit-section">
+
+            <div class="section-heading">
+                <h2>عادت جدید</h2>
+                <p>یک عادت خوب به برنامه هفتگی‌ات اضافه کن.</p>
+            </div>
+
+            <form id="habitForm">
+                <input
+                    type="text"
+                    id="habitInput"
+                    placeholder="مثلاً مطالعه روزانه"
+                    autocomplete="off"
+                >
+
+                <button type="submit">+ افزودن عادت</button>
+            </form>
+
+            <p id="formMessage" role="status"></p>
+
+        </section>
+
+        <section class="habits-section">
+
+            <div class="habits-header">
+                <div>
+                    <h2>عادت‌های من</h2>
+                    <p id="habitCount">۰ عادت</p>
+                </div>
+            </div>
+
+            <div class="weekdays">
+                <span>شنبه</span>
+                <span>یکشنبه</span>
+                <span>دوشنبه</span>
+                <span>سه‌شنبه</span>
+                <span>چهارشنبه</span>
+                <span>پنجشنبه</span>
+                <span>جمعه</span>
+            </div>
+
+            <div id="habitList">
+
+                <div class="empty-state">
+                    <p>هنوز عادتی اضافه نکرده‌ای!</p>
+                    <span>اولین عادتت را ثبت کن.</span>
+                </div>
+
+            </div>
+
+            <div class="reset-section">
+                <button type="button" id="resetWeek">
+                    شروع دوباره هفته
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="ali.js"></script>
+
+</body>
+</html>
